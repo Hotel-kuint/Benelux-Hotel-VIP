@@ -1,0 +1,8 @@
+
+{
+  "name": "Benelux Hotel VIP",
+  "description": "A premium, VIP-style hotel website featuring a dark ash and gold theme, multilingual support, and an AI-powered image animator using Gemini Veo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
